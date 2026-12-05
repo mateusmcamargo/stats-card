@@ -20,7 +20,7 @@
     <text x="24" y="56"><tspan class="accent">$</tspan> stats --user mateusmcamargo</text>
     <text class="strong" x="24" y="82"># totals</text>
     <text x="24" y="102">commits (last year)</text>
-    <text class="strong end" x="456" y="102">708</text>
+    <text class="strong end" x="456" y="102">723</text>
     <text x="24" y="122">pull requests</text>
     <text class="strong end" x="456" y="122">13</text>
     <text x="24" y="142">issues</text>
@@ -32,12 +32,12 @@
     <text class="strong" x="24" y="210"># languages</text>
     <text x="24" y="230">TypeScript</text>
     <rect class="track" x="130.5" y="220.5" width="250" height="10"/>
-    <rect class="bar" x="131" y="220" width="136" height="11"/>
+    <rect class="bar" x="131" y="220" width="135" height="11"/>
     <text class="strong end" x="456" y="230">54.4%</text>
     <text x="24" y="250">SCSS</text>
     <rect class="track" x="130.5" y="240.5" width="250" height="10"/>
     <rect class="bar" x="131" y="240" width="40" height="11"/>
-    <text class="strong end" x="456" y="250">16.1%</text>
+    <text class="strong end" x="456" y="250">16.0%</text>
     <text x="24" y="270">JavaScript</text>
     <rect class="track" x="130.5" y="260.5" width="250" height="10"/>
     <rect class="bar" x="131" y="260" width="19" height="11"/>
@@ -52,11 +52,11 @@
     <text class="strong end" x="456" y="310">5.6%</text>
     <text class="strong" x="24" y="338"># streak</text>
     <text x="24" y="358">contributions</text>
-    <text class="strong end" x="456" y="358">741</text>
+    <text class="strong end" x="456" y="358">756</text>
     <text x="24" y="378">current streak</text>
-    <text class="strong end" x="456" y="378">29 days</text>
+    <text class="strong end" x="456" y="378">30 days</text>
     <text x="24" y="398">longest streak</text>
-    <text class="strong end" x="456" y="398">29 days</text>
+    <text class="strong end" x="456" y="398">30 days</text>
     <text x="24" y="426"><tspan class="accent">$</tspan></text>
     <rect class="cursor" x="40" y="414" width="8" height="15"/>
 </svg>
